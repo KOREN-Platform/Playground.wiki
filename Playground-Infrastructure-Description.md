@@ -1,1 +1,1 @@
-Playground Infrastructure Description
+![](https://github.com/KOREN-Platform/Playground/blob/master/Images/SDI.png)
