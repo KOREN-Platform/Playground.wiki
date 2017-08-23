@@ -1,6 +1,7 @@
 Smart Air IoT-Cloud Service
 ===================
 
+![](Open-Playground/images/4.png)
 ![SmartX 오픈 플랫폼 을 활용한 선택한 산업인터넷 도메인에 대한 응용서비스 실증](Open-Playground/images/4.png)
 
 Smart Air IoT-Cloud 서비스는 여러 사이트에서 기상정보 및 미세먼지 정도를 측정하기 위한 다양한 형태의 데이터 수집 센서(온습도 센서, 먼지센서, 가스센서, 빛 센서 및 카메라 센서 등)들을 탑재한 고정형 또는 이동형 IoT기기(드론, 스마트폰)들을 운용하여 지속적으로 데이터를 수집하고 분석하는 서비스이다.
