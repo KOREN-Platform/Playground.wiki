@@ -5,3 +5,5 @@
 [Playground User Guide](https://github.com/KOREN-Platform/Open-Playground/wiki/Playground-User-Guide)
 
 [Playground Infrastructure Description](https://github.com/KOREN-Platform/Open-Playground/wiki/Playground-Infrastructure-Description)
+
+[Smart Air IoT Cloud Service](https://github.com/KOREN-Platform/Open-Playground/wiki/Smart-Air-IoT-Cloud-Service)
