@@ -14,7 +14,7 @@ SmartX Open Platform에서 제공하는 Open SDN/SDI API를 활용하여 필요�
 Software Solutions
 ----------------------------
 | No. | Software | Developer | Github Repository |
-|:---:|:---:|:---:|:---:|
-| -   | - | - | - |
+|:---:|:---:|:---:|:-----------|
+| -   | - | - | https://github.com/KOREN-Platform/Open-Platform/tree/master/Orchestration_OpenAPIs |
 
 
