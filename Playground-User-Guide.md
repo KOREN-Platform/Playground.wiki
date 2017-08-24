@@ -1,5 +1,3 @@
-Playground User Guide
-======================
 ##Open API for OF@KOREN Playground Users
 
 ![](https://raw.githubusercontent.com/SmartX-Labs/KOREN-Playground/master/images/OpenAPI.png)
