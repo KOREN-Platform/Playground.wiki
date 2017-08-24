@@ -14,4 +14,3 @@
 
 
 ![](https://raw.githubusercontent.com/SmartX-Labs/KOREN-Playground/master/images/infra2.PNG)
-d.png)
