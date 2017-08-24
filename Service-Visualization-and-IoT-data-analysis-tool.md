@@ -10,7 +10,7 @@ IoT-Cloud 서비스의 원활한 운용 및 데이터 분석을 위하여 서비
 Software Solutions
 ----------------------------
 | No. | Software | Developer | Github Repository |
-|:---:|:---:|:---:|:---:|
-| -   | - | - | - |
+|:---:|:---:|:---:|:----------------------|
+| -   | - | - | https://github.com/KOREN-Platform/Open Playground/tree/master/Playground_Introduction/Service%20Visualization%20and%20IoT%20data%20analysis%20tool |
 
 
