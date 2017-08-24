@@ -1,4 +1,4 @@
-##Open API for OF@KOREN Playground Users
+# Open API for OF@KOREN Playground Users
 
 ![](https://raw.githubusercontent.com/SmartX-Labs/KOREN-Playground/master/images/OpenAPI.png)
 
