@@ -11,6 +11,6 @@ Software Solutions
 ----------------------------
 | No. | Software | Developer | Github Repository |
 |:---:|:---:|:---:|:----------------------|
-| -   | - | - | https://github.com/KOREN-Platform/Open Playground/tree/master/Playground_Introduction/Service%20Visualization%20and%20IoT%20data%20analysis%20tool |
+| -   | - | - | ttps://github.com/KOREN-Platform/Open Playground/tree/master/Playground_Introduction/Service%20Visualization%20and%20IoT%20data%20analysis%20tool|
 
 
