@@ -15,6 +15,6 @@ Software Solutions
 ----------------------------
 | No. | Software | Developer | Github Repository |
 |:---:|:---:|:---:|:-----------|
-| -   | - | - | https://github.com/KOREN-Platform/Open-Platform/tree/master/Orchestration_OpenAPIs |
+| -   | - | - | https://github.com/KOREN-Platform/Open-Playground/tree/master/Playground_Introduction/Smart%20Air%20IoT-Cloud%20Service |
 
 
