@@ -1,5 +1,5 @@
 # Playground User Guide
-============================
+---------------------------
 - Step 1 Write registration following below form and send e-mail here : ops@smartx.kr  
 
 Format
