@@ -1,5 +1,29 @@
 # Playground User Guide
+============================
+- Step 1 Write registration following below form and send e-mail here : ops@smartx.kr  
 
+Format
+
+Account : please write like this: <school_ID> (ex. GIST_JG)
+
+Temporary password :
+
+Name :
+
+Phone :
+
+E-mail :
+
+- Step 2 Log-in your account to 210.114.90.12/horizon
+
+[How to Access VMs using SSH key 참고] (https://github.com/KOREN-Platform/Playground/blob/master/Playground_Introduction_Guide/User_Guide/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)
+
+- Step 3 How to Create Volume and Attach the Volume to Instance
+
+- Step 4 Follow simple tutorial and enjoy your playground
+
+*You can download "How to access VMs using SSH key" and OpenStack_Volume_Guide" pdf file under this page *
+  
 ## Tutorial Documents
 
 [How to Access VMs using SSH key](https://github.com/KOREN-Platform/Playground/blob/master/Playground_Introduction_Guide/User_Guide/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)
