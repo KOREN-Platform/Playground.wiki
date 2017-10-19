@@ -25,7 +25,7 @@ E-mail :
   
 ## Tutorial Documents
 
-[How to Access VMs using SSH key](https://github.com/KOREN-Platform/Playground/blob/master/Playground_Introduction_Guide/User_Guide/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)
+[How to Access VMs using SSH key 참고](https://github.com/KOREN-Platform/Playground/blob/master/Playground_Introduction_Guide/User_Guide/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)
 
 ## Tutorial Video
 
