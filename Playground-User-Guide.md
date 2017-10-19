@@ -16,7 +16,7 @@ E-mail :
 
 - Step 2 Log-in your account to 210.114.90.12/horizon
 
-[How to Access VMs using SSH key](https://github.com/KOREN-Platform/Playground/blob/master/Playground_Introduction_Guide/User_Guide/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)  
+[How to Access VMs using SSH key 참고](https://github.com/KOREN-Platform/Playground/blob/master/Playground_Introduction_Guide/User_Guide/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)  
 - Step 3 How to Create Volume and Attach the Volume to Instance
 
 - Step 4 Follow simple tutorial and enjoy your playground
@@ -25,7 +25,7 @@ E-mail :
   
 ## Tutorial Documents
 
-[How to Access VMs using SSH key 참고](https://github.com/KOREN-Platform/Playground/blob/master/Playground_Introduction_Guide/User_Guide/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)
+[How to Access VMs using SSH key](https://github.com/KOREN-Platform/Playground/blob/master/Playground_Introduction_Guide/User_Guide/How%20to%20Access%20VMs%20using%20SSH%20key.pdf)
 
 ## Tutorial Video
 
