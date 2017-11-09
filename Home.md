@@ -35,6 +35,9 @@ Playground는 의미 그대로 사용자들이 하고 싶은 다양한 실증을
  IoT 디바이스 사이의 네트워크 토폴로지/상태 정보를 수집하고, OpenStack의 Horizon, Neutron 등의 서비스를 통해 Cloud Box
 > - Type-S Box  
  ONOS SDN 제어기를 기반으로 Server와 Switch 파트를 한 하드웨어에 담고 있는 형태의 융합형 자원 Box
-
+  
+![](https://github.com/KOREN-Platform/Playground/blob/master/Images/KOREN%20SmartX%20Open%20Playground%20%26%20KOREN%20SDI.PNG)
+  
+  
 [1]윤희범, 김승룡, 김종원. (2016). SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정. 한국통신학회논문지, 41(11), 1598-1607.  
 [2]김종원. (2015). SDN/NFV/Cloud를 통합한 소프트웨어-정의 인프라. 한국통신학회지(정보와통신), 32(7), 3-8.
