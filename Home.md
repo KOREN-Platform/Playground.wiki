@@ -20,11 +20,20 @@ Playground는 의미 그대로 사용자들이 하고 싶은 다양한 실증을
 
 ![](https://raw.githubusercontent.com/SmartX-Labs/KOREN-Playground/master/images/infra2.PNG)
 
-## Type-O Box
+### 용어표
+-KOREN SDI (Software-Defined Infrastructure: 소프트웨어-정의 인프라): 종단간에 산재된 계산/저장 서버 및 스위치 자원들을 중앙집중형 관제가 가능하도록 구축하여 소프트웨어-정의 방식으로 통합한 인프라 형태이며, SDN/NFV/Cloud 기술을 융합하여 일체화시킨 인프라 형태의 모습을 갖추는 것이 일반적임. 이러한 추세에 대응하여 KOREN에서는 KOREN SDI로의 고도화가 2017~2019년 예정으로 추진되고 있음.
 
-## Type-C Box
+-SD-WAN (Software-defined Wide Area Network: 소프트웨어-정의 광역통신망): 단일 사용자 집단에 소속된 분산된 사이트들을 연결하는 WAN을 소프트웨어-정의 기반으로 관제하는 방식임. 고가의 단일 MPLS (Multi Protocol Label Switching) WAN에 의존하지 않고 저렴한 다수 WAN들을 통합하여 분산된 사이트들을 연결하는 사설 오버레이 네트워킹을 지원함.
 
-## Type-S Box
+-Distributed Cloud (분산 클라우드): 단일 사용자 집단에 소속된 분산된 사이트들을 연결하는 통합적으로 제공하는 클라우드.  
+ 
+-SD-Access (Software-defined Access: 소프트웨어-정의 액세스): 분산된 IoT 디바이스들을 연결하면서, 다양한 통신 인터페이스를 사용하는 유/무선 IoT 네트워크들을 소프트웨어-정의 기반으로 관제하는 방식임.  IoT 디바이스들과 근접한 위치에서 IoT-Cloud 형태로 분산 클라우드와의 안정된 연결을 지원하면서, SD-Access 대응 서버-스위치들의 계산/저장 자원들을 활용하여 IoT 데이터에 대한 전처리를 담당함.  
 
-[1]윤희범, 김승룡, 김종원. (2016). SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정. 한국통신학회논문지, 41(11), 1598-1607.
+-Type-O Box: IoT와 Cloud 사이에 위치하여 유연한 연결성을 제공하는 SD-Access의 적용을 위한 Box. Type O SD-Access Box는 와이파이 및 유선 연결을 통해 드론, 스마트폰과 같은 IoT 기기들에게 네트워킹을 제공하며, 관제타워의 SD-Access SDN 제어기의 제어 하에 IoT 어플리케이션이 생성하는 데이터를 클라우드로 전달하는 역할을 한다.
+
+-Type-C Box: IoT 디바이스 사이의 네트워크 토폴로지/상태 정보를 수집하고, OpenStack의 Horizon, Neutron 등의 서비스를 통해 Cloud Box
+
+-Type-S Box: ONOS SDN 제어기를 기반으로 Server와 Switch 파트를 한 하드웨어에 담고 있는 형태의 융합형 자원 Box
+
+[1]윤희범, 김승룡, 김종원. (2016). SmartX-mini Playground 상의 IoT-Cloud 서비스에 대한 SDN 기반 모니터링 데이터 수집 경로 설정. 한국통신학회논문지, 41(11), 1598-1607.  
 [2]김종원. (2015). SDN/NFV/Cloud를 통합한 소프트웨어-정의 인프라. 한국통신학회지(정보와통신), 32(7), 3-8.
